@@ -1,0 +1,13 @@
+{
+  "metrics": {
+    "rmse": 996.396126930138,
+    "mae": 827.1087720221316,
+    "mape_pct": 20.837521854844404,
+    "r2": 0.7174876115226556
+  },
+  "figures": {
+    "actual_vs_predicted": "reports/figures/actual_vs_predicted.png",
+    "residuals": "reports/figures/residuals.png",
+    "predicted_vs_actual": "reports/figures/predicted_vs_actual.png"
+  }
+}

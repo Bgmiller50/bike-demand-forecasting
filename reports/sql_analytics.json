@@ -1,0 +1,159 @@
+{
+  "queries": {
+    "01_demand_by_season.sql": [
+      {
+        "season": 1,
+        "yr": 0,
+        "days": 90,
+        "avg_demand": 1666.7,
+        "peak_demand": 3239
+      },
+      {
+        "season": 2,
+        "yr": 0,
+        "days": 92,
+        "avg_demand": 3775.2,
+        "peak_demand": 5805
+      },
+      {
+        "season": 3,
+        "yr": 0,
+        "days": 94,
+        "avg_demand": 4464.4,
+        "peak_demand": 6043
+      },
+      {
+        "season": 4,
+        "yr": 0,
+        "days": 89,
+        "avg_demand": 3664.5,
+        "peak_demand": 5511
+      },
+      {
+        "season": 1,
+        "yr": 1,
+        "days": 91,
+        "avg_demand": 3531.3,
+        "peak_demand": 7836
+      },
+      {
+        "season": 2,
+        "yr": 1,
+        "days": 92,
+        "avg_demand": 6209.5,
+        "peak_demand": 8362
+      },
+      {
+        "season": 3,
+        "yr": 1,
+        "days": 94,
+        "avg_demand": 6824.2,
+        "peak_demand": 8714
+      },
+      {
+        "season": 4,
+        "yr": 1,
+        "days": 89,
+        "avg_demand": 5791.9,
+        "peak_demand": 8555
+      }
+    ],
+    "02_demand_by_weather.sql": [
+      {
+        "weathersit": 1,
+        "days": 463,
+        "avg_demand": 4876.8,
+        "avg_temp": 0.512,
+        "avg_humidity": 0.566
+      },
+      {
+        "weathersit": 2,
+        "days": 247,
+        "avg_demand": 4035.9,
+        "avg_temp": 0.47,
+        "avg_humidity": 0.726
+      },
+      {
+        "weathersit": 3,
+        "days": 21,
+        "avg_demand": 1803.3,
+        "avg_temp": 0.433,
+        "avg_humidity": 0.849
+      }
+    ],
+    "03_monthly_demand.sql": [
+      {
+        "mnth": 1,
+        "avg_demand": 2176.3,
+        "std_demand": 1161.7,
+        "days": 62
+      },
+      {
+        "mnth": 2,
+        "avg_demand": 2655.3,
+        "std_demand": 1145.3,
+        "days": 57
+      },
+      {
+        "mnth": 3,
+        "avg_demand": 3692.3,
+        "std_demand": 1899.3,
+        "days": 62
+      },
+      {
+        "mnth": 4,
+        "avg_demand": 4484.9,
+        "std_demand": 1776.2,
+        "days": 60
+      },
+      {
+        "mnth": 5,
+        "avg_demand": 5349.8,
+        "std_demand": 1298.7,
+        "days": 62
+      },
+      {
+        "mnth": 6,
+        "avg_demand": 5772.4,
+        "std_demand": 1240.4,
+        "days": 60
+      },
+      {
+        "mnth": 7,
+        "avg_demand": 5563.7,
+        "std_demand": 1273.8,
+        "days": 62
+      },
+      {
+        "mnth": 8,
+        "avg_demand": 5664.4,
+        "std_demand": 1494.5,
+        "days": 62
+      },
+      {
+        "mnth": 9,
+        "avg_demand": 5766.5,
+        "std_demand": 1810.1,
+        "days": 60
+      },
+      {
+        "mnth": 10,
+        "avg_demand": 5199.2,
+        "std_demand": 1988.4,
+        "days": 62
+      },
+      {
+        "mnth": 11,
+        "avg_demand": 4247.2,
+        "std_demand": 1285.7,
+        "days": 60
+      },
+      {
+        "mnth": 12,
+        "avg_demand": 3403.8,
+        "std_demand": 1549.6,
+        "days": 62
+      }
+    ]
+  }
+}

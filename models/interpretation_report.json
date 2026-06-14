@@ -1,0 +1,51 @@
+{
+  "top_features": [
+    {
+      "importance": 0.3206837428146754,
+      "feature": "num__temp"
+    },
+    {
+      "importance": 0.2602756387342137,
+      "feature": "num__yr"
+    },
+    {
+      "importance": 0.22474090166611976,
+      "feature": "num__atemp"
+    },
+    {
+      "importance": 0.05057046593331288,
+      "feature": "num__hum"
+    },
+    {
+      "importance": 0.04997305614615267,
+      "feature": "num__season"
+    },
+    {
+      "importance": 0.035031827624544126,
+      "feature": "num__weathersit"
+    },
+    {
+      "importance": 0.02734536843122909,
+      "feature": "num__windspeed"
+    },
+    {
+      "importance": 0.018806041372736337,
+      "feature": "num__mnth"
+    },
+    {
+      "importance": 0.005816595138495536,
+      "feature": "num__weekday"
+    },
+    {
+      "importance": 0.004237366607863807,
+      "feature": "num__workingday"
+    },
+    {
+      "importance": 0.0025189955306568522,
+      "feature": "num__holiday"
+    }
+  ],
+  "figures": {
+    "feature_importance": "reports/figures/feature_importance.png"
+  }
+}

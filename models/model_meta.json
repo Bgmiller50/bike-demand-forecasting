@@ -1,0 +1,52 @@
+{
+  "best_model": "gradient_boosting",
+  "best_rmse": 996.396126930138,
+  "best_mae": 827.1087720221316,
+  "best_mape_pct": 20.837521854844404,
+  "best_r2": 0.7174876115226556,
+  "cv_rmse_mean": 1143.6744113005989,
+  "model_comparison": {
+    "ridge": {
+      "rmse": 1161.9696991569813,
+      "mae": 862.8565131227397,
+      "mape_pct": 26.102205352995316,
+      "r2": 0.6157949742841753,
+      "cv_rmse_mean": 1165.3518867984924,
+      "cv_rmse_std": 159.1648364976365
+    },
+    "random_forest": {
+      "rmse": 1115.7205242859545,
+      "mae": 913.0692063492064,
+      "mape_pct": 23.320146601633862,
+      "r2": 0.6457708639802601,
+      "cv_rmse_mean": 1299.9235010573457,
+      "cv_rmse_std": 432.66649599121314
+    },
+    "gradient_boosting": {
+      "rmse": 996.396126930138,
+      "mae": 827.1087720221316,
+      "mape_pct": 20.837521854844404,
+      "r2": 0.7174876115226556,
+      "cv_rmse_mean": 1143.6744113005989,
+      "cv_rmse_std": 304.58601511556645
+    }
+  },
+  "n_train": 584,
+  "n_test": 147,
+  "train_end_date": "2012-08-06",
+  "test_start_date": "2012-08-07",
+  "split_method": "chronological",
+  "feature_columns": [
+    "season",
+    "yr",
+    "mnth",
+    "holiday",
+    "weekday",
+    "workingday",
+    "weathersit",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed"
+  ]
+}
