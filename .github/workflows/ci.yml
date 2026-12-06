@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Cache UCI Bike Sharing dataset
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: uci-bike-sharing-${{ hashFiles('src/config.py') }}
+
+      - name: Download and prepare dataset
+        run: |
+          for attempt in 1 2 3; do
+            python -m src.load_data && exit 0
+            echo "Download attempt $attempt failed; retrying in $((attempt * 10))s"
+            rm -f data/raw/bike_sharing.zip
+            sleep $((attempt * 10))
+          done
+          exit 1
+
+      - name: Run tests
+        env:
+          MPLBACKEND: Agg
+        run: python -m pytest tests/ -v

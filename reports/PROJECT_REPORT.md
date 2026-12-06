@@ -89,7 +89,11 @@ Test: 2012-08-07 → 2012-12-31 (147 days)
 ## 8. Reproducibility
 
 ```bash
-make setup && make pipeline && make test
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+make pipeline && make test
 ```
+
+Tests run automatically on every push and pull request via GitHub Actions (Python 3.11).
 
 **Barrington Miller** — [GitHub](https://github.com/Bgmiller50) · barringtonmiller55@gmail.com
