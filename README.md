@@ -1,8 +1,10 @@
 # Daily Bike Demand Forecasting
 
-[![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)]()
-[![Regression](https://img.shields.io/badge/Task-Regression-green)]()
-[![Time Series](https://img.shields.io/badge/Validation-Chronological-orange)]()
+[![CI](https://github.com/Bgmiller50/bike-demand-forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/Bgmiller50/bike-demand-forecasting/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Regression](https://img.shields.io/badge/Task-Regression-green)](#results)
+[![Time Series](https://img.shields.io/badge/Validation-Chronological-orange)](#pipeline)
 
 > **Regression + time series** pipeline forecasting daily bike rentals — rounds out a classification-heavy portfolio with chronological validation and forecasting metrics.
 
@@ -12,13 +14,15 @@
 
 ## What makes this well-rounded
 
-| Dimension | This project | Your other repos |
-|-----------|--------------|------------------|
+| Dimension | This project | Other portfolio repos |
+|-----------|--------------|-----------------------|
 | Problem type | **Regression / forecasting** | Classification |
 | Validation | **Chronological split** | Random stratified |
 | Metrics | **RMSE, MAPE, R²** | ROC-AUC, sensitivity |
 | Leakage control | Drops component targets | Clinical thresholds |
 | Domain | Mobility / operations | Healthcare + product |
+
+Other portfolio repos: [heart-disease-ml](https://github.com/Bgmiller50/heart-disease-ml) · [hospital-readmission-ml](https://github.com/Bgmiller50/hospital-readmission-ml) · [customer-churn-ml](https://github.com/Bgmiller50/customer-churn-ml)
 
 ---
 
@@ -54,8 +58,11 @@ git clone https://github.com/Bgmiller50/bike-demand-forecasting.git
 cd bike-demand-forecasting
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-make pipeline
+make pipeline   # downloads the UCI dataset on first run
+make test       # pytest smoke tests
 ```
+
+Tests also run on every push and pull request via [GitHub Actions](.github/workflows/ci.yml) (Python 3.11).
 
 ---
 
@@ -80,6 +87,12 @@ make pipeline
 | [hospital-readmission-ml](https://github.com/Bgmiller50/hospital-readmission-ml) | Healthcare ops @ scale | 101K rows + SQL |
 | [customer-churn-ml](https://github.com/Bgmiller50/customer-churn-ml) | Product analytics | SHAP + retention |
 | **bike-demand-forecasting** | **Regression / time series** | **Chronological validation** |
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). Data: [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset) (CC BY 4.0).
 
 ---
 
